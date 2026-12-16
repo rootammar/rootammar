@@ -1,4 +1,4 @@
-<!-- Profile README for @ammar49-cyber -->
+<!-- Profile README for @rootammar -->
 
 <div align="center">
 
@@ -8,7 +8,7 @@
 
 I build software, investigate how systems work, and turn technical ideas into working projects.
 
-[![GitHub](https://img.shields.io/badge/GitHub-ammar49--cyber-181717?style=flat-square&logo=github)](https://github.com/ammar49-cyber)
+[![GitHub](https://img.shields.io/badge/GitHub-rootmmar-181717?style=flat-square&logo=github)](https://github.com/rootammar)
 [![SneppX](https://img.shields.io/badge/Organization-SneppX-635BFF?style=flat-square&logo=github)](https://github.com/SneppX)
 
 </div>
