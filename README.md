@@ -52,7 +52,7 @@ I use GitHub to build in public, maintain projects, contribute to open source, a
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=ammar49-cyber&theme=transparent&hide_border=true)](https://github.com/ammar49-cyber)
+[![GitHub Streak](https://streak-stats.demolab.com?user=rootammar&theme=transparent&hide_border=true)](https://github.com/rootammar)
 
 [![Ammar's contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=rootammar&theme=github-compact&hide_border=true)](https://github.com/rootammar)
 
